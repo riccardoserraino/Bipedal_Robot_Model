@@ -10,13 +10,7 @@ MultiBody and Rotational libraries plus a custom motor from `STTlibrary`.
 Everything lives in one package: `BipedalRobot.mo`.
 
 ## How it works
-Each joint is position-controlled but driven by a **velocity** command:
-
-```
-setpoint --> GaitGenerator --> AngularPositionController --> motor --> joint
-(smoothing / slew-rate)        (P(I) + velocity feedforward)      |
-        ^-------------------- measured angle (AngleSensor) --------+
-```
+Each joint is position-controlled but driven by a **velocity** command.
 
 Signal convention:
 - `q*` = measured joint angle `[rad]`
